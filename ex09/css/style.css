@@ -1,0 +1,131 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  padding: 36px 16px;
+  min-height: 100vh;
+  background-color: #eef2f7;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  color: #1f2937;
+}
+
+.the-cv {
+  max-width: 860px;
+  width: 100%;
+  border-radius: 12px;
+  display: grid;
+  grid-template-columns: 280px 1fr;
+  overflow: hidden;
+  background-color: #FFFFFF;
+  box-shadow: 0 14px 36px rgba(15, 23, 42, 0.14);
+}
+
+.cot-trai {
+  background: linear-gradient(180deg, #1565C0, #0d3f7a);
+  color: #FFFFFF;
+  padding: 34px 24px;
+}
+
+.avatar {
+  width: 110px;
+  height: 110px;
+  background-color: #FFFFFF;
+  color: #1565C0;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 36px;
+  font-weight: 700;
+  margin: 0 auto 18px;
+  letter-spacing: 1px;
+}
+
+.ho-ten {
+  margin: 0 0 6px;
+  font-size: 22px;
+  text-align: center;
+}
+
+.chuc-danh {
+  margin: 0 0 26px;
+  font-size: 14px;
+  text-align: center;
+  color: #dbeafe;
+}
+
+.lien-he {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  text-align: left;
+  font-size: 14px;
+  line-height: 2;
+}
+
+.cot-phai {
+  padding: 30px 32px;
+}
+
+.muc {
+  margin-bottom: 22px;
+}
+
+.muc:last-child {
+  margin-bottom: 0;
+}
+
+.cot-phai h3 {
+  margin: 0 0 10px;
+  color: #1565C0;
+  font-size: 16px;
+  padding-bottom: 6px;
+  border-bottom: 2px solid #e3ebf5;
+}
+
+.cot-phai p {
+  margin: 0;
+  font-size: 14.5px;
+  line-height: 1.65;
+  color: #334155;
+}
+
+.danh-sach-ky-nang {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.danh-sach-ky-nang li {
+  background-color: #e8f0fe;
+  color: #1565C0;
+  font-size: 13.5px;
+  font-weight: 600;
+  padding: 5px 14px;
+  border-radius: 999px;
+}
+
+.lien-ket a {
+  color: #1565C0;
+  text-decoration: underline;
+  font-weight: 500;
+}
+
+.lien-ket span {
+  margin: 0 6px;
+  color: #94a3b8;
+}
+
+@media (max-width: 700px) {
+  .the-cv {
+    grid-template-columns: 1fr;
+  }
+}
