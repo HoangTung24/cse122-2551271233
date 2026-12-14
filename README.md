@@ -1,17 +1,62 @@
-# CSE122 - Thiết kế Web (`cse122-2551271233`)
+# CSE122 — Bài tập Thực hành Thiết kế Web (`2551271233`)
 
-Kho lưu trữ bài tập thực hành môn Thiết kế Web (CSE122).
+Kho lưu trữ các bài thực hành môn **Thiết kế Web (CSE122)**, xây dựng bằng HTML5 ngữ nghĩa, CSS3 hiện đại và JavaScript thuần.
+
+## Cấu trúc thư mục
+
+```text
+cse122-2551271233/
+├── .gitignore
+├── package.json
+├── README.md
+├── ex01/   # Bài 01: Trang thơ "Bốn mùa"
+├── ex02/   # Bài 02: Quảng cáo tour du lịch "Hành trình Trung Hoa"
+├── ex03/   # Bài 03: Trang giới thiệu Di sản Vịnh Hạ Long
+├── ex04/   # Bài 04: Trang giới thiệu thành phố Đà Nẵng
+├── ex05/   # Bài 05: Trang giới thiệu Công ty Hoa tươi Nhân Ái
+├── ex06/   # Bài 06: Bảng danh sách "Các món ngon Hà Nội"
+├── ex07/   # Bài 07: Trang chương trình khuyến mãi dầu gội Double Rich
+├── ex08/   # Bài 08: Cổng thông tin chuyên mục "Ai? Cái gì? Ở đâu?"
+├── ex09/   # Bài 09: Trang Hồ sơ cá nhân trực tuyến (CV Online)
+├── ex10/   # Bài 10: Trang Biểu mẫu liên hệ khách hàng (HTML5 Form)
+└── ex11/   # Bài 11: Thư viện ảnh danh thắng Việt Nam
+```
 
 ## Danh sách bài tập
 
-- [ex01](./ex01) — Bài 01: Trang thơ “Bốn mùa”
-- [ex02](./ex02) — Bài 02: Quảng cáo tour du lịch “Hành trình Trung Hoa”
-- [ex03](./ex03) — Bài 03: Trang giới thiệu Di sản Vịnh Hạ Long
-- [ex04](./ex04) — Bài 04: Trang giới thiệu thành phố Đà Nẵng
-- [ex05](./ex05) — Bài 05: Trang giới thiệu Công ty Hoa tươi Nhân Ái
-- [ex06](./ex06) — Bài 06: Bảng danh sách “Các món ngon Hà Nội”
-- [ex07](./ex07) — Bài 07: Trang chương trình khuyến mãi dầu gội Double Rich
-- [ex08](./ex08) — Bài 08: Cổng thông tin chuyên mục “Ai? Cái gì? Ở đâu?”
-- [ex09](./ex09) — Bài 09: Trang Hồ sơ cá nhân trực tuyến (CV Online)
-- [ex10](./ex10) — Bài 10: Trang Biểu mẫu liên hệ khách hàng (HTML5 Form)
-- [ex11](./ex11) — Bài 11: Thư viện ảnh danh thắng Việt Nam (figure / figcaption)
+| STT | Thư mục | Tên bài tập | Tài liệu |
+| :-: | :--- | :--- | :--- |
+| 01 | `ex01/` | Trang thơ "Bốn mùa" | [README.md](./ex01/README.md) |
+| 02 | `ex02/` | Quảng cáo tour du lịch "Hành trình Trung Hoa" | [README.md](./ex02/README.md) |
+| 03 | `ex03/` | Trang giới thiệu Di sản Vịnh Hạ Long | [README.md](./ex03/README.md) |
+| 04 | `ex04/` | Trang giới thiệu thành phố Đà Nẵng | [README.md](./ex04/README.md) |
+| 05 | `ex05/` | Trang giới thiệu Công ty Hoa tươi Nhân Ái | [README.md](./ex05/README.md) |
+| 06 | `ex06/` | Bảng danh sách "Các món ngon Hà Nội" | [README.md](./ex06/README.md) |
+| 07 | `ex07/` | Trang chương trình khuyến mãi dầu gội Double Rich | [README.md](./ex07/README.md) |
+| 08 | `ex08/` | Cổng thông tin chuyên mục "Ai? Cái gì? Ở đâu?" | [README.md](./ex08/README.md) |
+| 09 | `ex09/` | Trang Hồ sơ cá nhân trực tuyến (CV Online) | [README.md](./ex09/README.md) |
+| 10 | `ex10/` | Trang Biểu mẫu liên hệ khách hàng (HTML5 Form) | [README.md](./ex10/README.md) |
+| 11 | `ex11/` | Thư viện ảnh danh thắng Việt Nam (`figure` / `figcaption`) | [README.md](./ex11/README.md) |
+
+## Công nghệ & Quy chuẩn
+
+- **HTML5:** Cấu trúc ngữ nghĩa (`<main>`, `<header>`, `<article>`, `<section>`, `<figure>`), phân cấp tiêu đề chuẩn và thuộc tính hỗ trợ tiếp cận (`alt`, `aria-hidden`, `width`/`height` cho ảnh).
+- **CSS3:** Biến màu `:root`, Flexbox, CSS Grid, responsive với `@media` queries và đặt tên class theo chuẩn tiếng Anh `kebab-case`.
+- **Git Workflow:** Sử dụng chuẩn Conventional Commits (`feat`, `fix`, `style`, `docs`, `chore`) gắn phạm vi theo từng bài (`ex01`, `ex07`, ...).
+
+## Hướng dẫn chạy local
+
+```bash
+git clone https://github.com/HoangTung24/cse122-2551271233.git
+cd cse122-2551271233
+npm start
+```
+
+Hoặc mở trực tiếp file `exXX/index.html` bằng trình duyệt / VS Code Live Server.
+
+## Tác giả
+
+- **Sinh viên:** HoangTung24
+- **MSSV:** 2551271233
+- **Môn học:** CSE122 — Thiết kế Web
+- **Repository:** https://github.com/HoangTung24/cse122-2551271233
