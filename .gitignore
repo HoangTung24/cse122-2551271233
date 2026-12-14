@@ -1,4 +1,22 @@
+# OS generated files
 .DS_Store
+.DS_Store?
+._*
 Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# Editors & IDEs
 .vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Dependencies & build outputs
 node_modules/
+dist/
+build/
+
+# Logs
+*.log
