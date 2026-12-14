@@ -1,0 +1,126 @@
+:root {
+  --color-page-bg: #e2e8f0;
+  --color-clock-bg: #000000;
+  --color-panel-bg: #ffffff;
+  --color-greeting: #d32f2f;
+  --color-date: #475569;
+  --shadow-box: 0 14px 32px rgba(15, 23, 42, 0.2);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  padding: 24px 16px;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(135deg, #e2e8f0 0%, #cbd5e1 100%);
+  font-family: "Times New Roman", Cambria, serif;
+}
+
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+.clock-page {
+  width: 100%;
+  max-width: 480px;
+}
+
+.clock-wrapper {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 18px;
+}
+
+.clock-frame {
+  width: 100%;
+  background-color: var(--color-clock-bg);
+  border-radius: 14px;
+  padding: 24px 20px;
+  box-shadow: var(--shadow-box);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+}
+
+.digit-img,
+.colon-img {
+  width: 36px;
+  height: 48px;
+  display: block;
+  image-rendering: pixelated;
+}
+
+.colon-img {
+  width: 24px;
+  animation: colon-blink 1s steps(1, end) infinite;
+}
+
+@keyframes colon-blink {
+  0%, 49% {
+    opacity: 1;
+  }
+  50%, 100% {
+    opacity: 0.25;
+  }
+}
+
+.greeting-panel {
+  width: 100%;
+  background-color: var(--color-panel-bg);
+  border-radius: 14px;
+  padding: 20px 24px;
+  box-shadow: var(--shadow-box);
+  text-align: center;
+}
+
+.greeting-text {
+  margin: 0;
+  color: var(--color-greeting);
+  font-size: 32px;
+  font-weight: 700;
+  letter-spacing: 0.4px;
+}
+
+.date-text {
+  margin: 8px 0 0;
+  color: var(--color-date);
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  font-size: 14px;
+}
+
+@media (max-width: 480px) {
+  .clock-frame {
+    padding: 18px 12px;
+    gap: 5px;
+  }
+
+  .digit-img {
+    width: 28px;
+    height: 38px;
+  }
+
+  .colon-img {
+    width: 18px;
+    height: 38px;
+  }
+
+  .greeting-text {
+    font-size: 24px;
+  }
+}
