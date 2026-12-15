@@ -19,7 +19,13 @@ cse122-2551271233/
 ├── ex08/   # Bài 08: Cổng thông tin chuyên mục "Ai? Cái gì? Ở đâu?"
 ├── ex09/   # Bài 09: Trang Hồ sơ cá nhân trực tuyến (CV Online)
 ├── ex10/   # Bài 10: Trang Biểu mẫu liên hệ khách hàng (HTML5 Form)
-└── ex11/   # Bài 11: Thư viện ảnh danh thắng Việt Nam
+├── ex11/   # Bài 11: Thư viện ảnh danh thắng Việt Nam
+├── ex12/   # Bài 12: Ứng dụng In lịch tờ theo Ngày – Tháng – Năm
+├── ex13/   # Bài 13: Đồng hồ số điện tử thời gian thực (setInterval)
+├── ex14/   # Bài 14: Trang chuyên đề "6 Kỳ quan thiên nhiên Việt Nam"
+├── ex15/   # Bài 15: Ứng dụng Máy tính bỏ túi đơn giản (Calculator)
+├── ex16/   # Bài 16: Ứng dụng Quản lý danh sách việc cần làm (To-do List)
+└── ex17/   # Bài 17: Kiểm tra dữ liệu biểu mẫu bằng JavaScript
 ```
 
 ## Danh sách bài tập
@@ -37,6 +43,12 @@ cse122-2551271233/
 | 09 | `ex09/` | Trang Hồ sơ cá nhân trực tuyến (CV Online) | [README.md](./ex09/README.md) |
 | 10 | `ex10/` | Trang Biểu mẫu liên hệ khách hàng (HTML5 Form) | [README.md](./ex10/README.md) |
 | 11 | `ex11/` | Thư viện ảnh danh thắng Việt Nam (`figure` / `figcaption`) | [README.md](./ex11/README.md) |
+| 12 | `ex12/` | Ứng dụng In lịch tờ theo Ngày – Tháng – Năm | [README.md](./ex12/README.md) |
+| 13 | `ex13/` | Đồng hồ số điện tử thời gian thực (`setInterval`) | [README.md](./ex13/README.md) |
+| 14 | `ex14/` | Trang chuyên đề "6 Kỳ quan thiên nhiên Việt Nam" | [README.md](./ex14/README.md) |
+| 15 | `ex15/` | Ứng dụng Máy tính bỏ túi đơn giản (Calculator) | [README.md](./ex15/README.md) |
+| 16 | `ex16/` | Ứng dụng Quản lý danh sách việc cần làm (To-do List) | [README.md](./ex16/README.md) |
+| 17 | `ex17/` | Kiểm tra dữ liệu biểu mẫu bằng JavaScript (Form Validation) | [README.md](./ex17/README.md) |
 
 ## Công nghệ & Quy chuẩn
 
