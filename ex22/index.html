@@ -9,8 +9,43 @@
 <body>
   <main class="page-wrapper">
     <header class="thanh-dau">
-      <h1>Chế độ Tối / Sáng</h1>
+      <h1 class="page-title">Chế độ Tối / Sáng</h1>
+
+      <button type="button" class="cong-gat" id="theme-toggle">
+        <span class="toggle-knob"></span>
+      </button>
     </header>
+
+    <section class="cards-stack">
+      <article class="info-card">
+        <h2 class="card-title">Biến CSS (CSS Variables)</h2>
+        <p class="card-desc">
+          Toàn bộ màu sắc được khai báo trong <code>:root</code> và ghi đè bằng class <code>.toi</code>.
+        </p>
+      </article>
+
+      <article class="info-card">
+        <h2 class="card-title">Chuyển đổi bằng JavaScript</h2>
+        <p class="card-desc">
+          Nút gạt thêm/bỏ class <code>.toi</code> trên <code>&lt;body&gt;</code> — mọi thành phần tự đổi màu.
+        </p>
+      </article>
+
+      <article class="info-card">
+        <h2 class="card-title">Chuyển màu mượt</h2>
+        <p class="card-desc">
+          Dùng <code>transition</code> để màu nền và chữ chuyển dần, không bị giật.
+        </p>
+      </article>
+    </section>
+
+    <footer class="status-footer">
+      <p class="status-note" id="theme-status">
+        Đây là giao diện ở chế độ SÁNG (đang bật).
+      </p>
+    </footer>
   </main>
+
+  <script src="js/script.js"></script>
 </body>
 </html>
