@@ -1,0 +1,66 @@
+:root {
+  --color-page-bg: #0f1419;
+  --color-card-bg: #161b22;
+  --color-stage-bg: #1c2226;
+  --color-border: #2d3748;
+  --color-text: #f1f5f9;
+  --color-muted: #94a3b8;
+  --color-btn-bg: #26313d;
+  --color-btn-hover: #334155;
+  --color-active: #0d6efd;
+  --color-active-hover: #0b5ed7;
+  --shadow-card: 0 20px 44px rgba(0, 0, 0, 0.5);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+.svg-defs {
+  position: absolute;
+  width: 0;
+  height: 0;
+  overflow: hidden;
+}
+
+body {
+  margin: 0;
+  padding: 28px 16px;
+  min-height: 100vh;
+  background-color: var(--color-page-bg);
+  color: var(--color-text);
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.page-wrapper {
+  width: 100%;
+  max-width: 780px;
+}
+
+.lab-card {
+  background-color: var(--color-card-bg);
+  border: 1px solid var(--color-border);
+  border-radius: 16px;
+  padding: 24px;
+  box-shadow: var(--shadow-card);
+  text-align: center;
+}
+
+.lab-header {
+  margin-bottom: 20px;
+}
+
+.lab-title {
+  margin: 0 0 6px;
+  font-size: 24px;
+  font-weight: 700;
+}
+
+.lab-subtitle {
+  margin: 0;
+  font-size: 14px;
+  color: var(--color-muted);
+}
