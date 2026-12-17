@@ -55,3 +55,106 @@ body {
   gap: 24px;
   align-items: stretch;
 }
+
+.plan {
+  background-color: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: 16px;
+  padding: 28px 24px;
+  box-shadow: var(--shadow-plan);
+  display: flex;
+  flex-direction: column;
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.plan:hover {
+  transform: translateY(-6px);
+}
+
+.plan.hot {
+  border: 2px solid var(--color-primary);
+  transform: translateY(-10px);
+  box-shadow: var(--shadow-hot);
+}
+
+.plan.hot:hover {
+  transform: translateY(-14px);
+}
+
+.plan-badge {
+  align-self: flex-start;
+  display: inline-block;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.8px;
+  padding: 4px 10px;
+  border-radius: 999px;
+  background-color: var(--color-badge-bg);
+  color: var(--color-primary);
+  margin-bottom: 14px;
+}
+
+.badge-hot {
+  background-color: var(--color-primary);
+  color: #ffffff;
+}
+
+.plan-name {
+  margin: 0 0 8px;
+  font-size: 22px;
+  font-weight: 700;
+}
+
+.plan-price {
+  margin: 0 0 20px;
+  font-size: 30px;
+  font-weight: 800;
+  color: var(--color-primary);
+}
+
+.plan-features {
+  list-style: none;
+  margin: 0 0 24px;
+  padding: 0;
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  font-size: 15px;
+  color: var(--color-muted);
+}
+
+.plan-features li::before {
+  content: "✓ ";
+  color: var(--color-primary);
+  font-weight: 700;
+}
+
+.plan-btn {
+  display: block;
+  text-align: center;
+  text-decoration: none;
+  padding: 12px 18px;
+  border-radius: 10px;
+  font-size: 15px;
+  font-weight: 700;
+  border: 2px solid var(--color-primary);
+  color: var(--color-primary);
+  background-color: transparent;
+  transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+.plan-btn:hover {
+  background-color: var(--color-primary);
+  color: #ffffff;
+}
+
+.btn-hot {
+  background-color: var(--color-primary);
+  color: #ffffff;
+}
+
+.btn-hot:hover {
+  background-color: var(--color-primary-hover);
+  border-color: var(--color-primary-hover);
+}
