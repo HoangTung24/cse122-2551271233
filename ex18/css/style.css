@@ -60,3 +60,81 @@ body {
   margin-top: 4px;
   color: var(--color-accent);
 }
+
+.cot-bai {
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: 24px;
+  align-items: start;
+  margin-bottom: 24px;
+}
+
+.article-text p {
+  margin: 0 0 14px;
+  font-size: 15px;
+  line-height: 1.75;
+  text-align: justify;
+}
+
+.article-text p:last-child {
+  margin-bottom: 0;
+}
+
+.cot-bai p:first-of-type::first-letter {
+  color: var(--color-accent);
+  font-size: 3rem;
+  font-weight: 700;
+  float: left;
+  line-height: 0.85;
+  padding-right: 8px;
+  padding-top: 4px;
+}
+
+.article-figure {
+  margin: 0;
+}
+
+.article-image {
+  width: 100%;
+  height: auto;
+  border-radius: 8px;
+  display: block;
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.14);
+}
+
+.figure-caption {
+  margin-top: 8px;
+  font-size: 13px;
+  font-style: italic;
+  color: var(--color-muted);
+  text-align: center;
+}
+
+.culinary-aside {
+  border: 2px solid var(--color-green);
+  background-color: var(--color-aside-bg);
+  border-radius: 10px;
+  padding: 18px 22px;
+}
+
+.aside-title {
+  margin: 0 0 12px;
+  font-size: 19px;
+  font-style: italic;
+  font-weight: 700;
+  color: var(--color-green);
+}
+
+.culinary-list {
+  margin: 0;
+  padding-left: 22px;
+  columns: 2;
+  column-gap: 28px;
+  list-style-image: url("../images/icon_list_c.gif");
+  font-size: 15px;
+  line-height: 1.85;
+}
+
+.culinary-list li {
+  break-inside: avoid;
+}
