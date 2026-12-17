@@ -38,3 +38,163 @@ body {
     "menu main qc";
   min-height: 540px;
 }
+
+.portal-banner {
+  grid-area: banner;
+  background-color: var(--color-red);
+  background-image:
+    linear-gradient(90deg, rgba(198, 40, 40, 0.9) 0%, rgba(142, 0, 0, 0.72) 100%),
+    url("../images/Nen_banner.jpg");
+  background-size: cover;
+  background-position: center;
+  color: #ffffff;
+  padding: 14px 22px;
+  display: flex;
+  align-items: center;
+  gap: 18px;
+}
+
+.banner-logo {
+  width: 72px;
+  height: 72px;
+  object-fit: contain;
+  border-radius: 8px;
+  background-color: rgba(255, 255, 255, 0.92);
+  padding: 4px;
+  flex-shrink: 0;
+}
+
+.banner-title {
+  margin: 0;
+  font-size: 26px;
+  font-weight: 700;
+  letter-spacing: 0.3px;
+}
+
+.banner-subtitle {
+  margin: 4px 0 0;
+  font-size: 13px;
+  opacity: 0.9;
+}
+
+.portal-menu {
+  grid-area: menu;
+  background: linear-gradient(180deg, var(--color-red) 0%, var(--color-red-dark) 100%);
+  padding: 16px 12px;
+}
+
+.menu-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.menu-link {
+  display: block;
+  color: #ffffff;
+  text-decoration: none;
+  font-size: 14px;
+  font-weight: 600;
+  padding: 10px 12px;
+  border-radius: 6px;
+  transition: background-color 0.2s ease, transform 0.15s ease;
+}
+
+.menu-link:hover,
+.menu-link.is-active {
+  background-color: rgba(255, 255, 255, 0.2);
+}
+
+.portal-main {
+  grid-area: main;
+  padding: 22px 24px;
+}
+
+.section-title {
+  margin: 0 0 14px;
+  color: var(--color-red);
+  font-size: 22px;
+  font-weight: 700;
+}
+
+.topic-bar {
+  background-color: var(--color-bar-bg);
+  border: 1px solid var(--color-bar-border);
+  border-radius: 6px;
+  padding: 10px 14px;
+  margin-bottom: 18px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.demo-box {
+  border: 1px solid var(--color-border);
+  border-radius: 8px;
+  padding: 18px 20px;
+  background-color: var(--color-surface);
+  margin-bottom: 18px;
+}
+
+.demo-lead {
+  margin: 0 0 16px;
+  font-size: 14px;
+  color: var(--color-muted);
+}
+
+.demo-preview {
+  text-align: center;
+  padding: 18px 12px;
+  border: 1px dashed var(--color-border);
+  border-radius: 6px;
+}
+
+.demo-org {
+  margin: 0 0 8px;
+  font-size: 18px;
+  font-weight: 700;
+  color: var(--color-red);
+}
+
+.demo-welcome {
+  margin: 0;
+  font-size: 16px;
+  font-weight: 600;
+}
+
+.info-strip {
+  font-size: 14px;
+  line-height: 1.6;
+  color: var(--color-muted);
+}
+
+.info-strip p {
+  margin: 0 0 8px;
+}
+
+.portal-ads {
+  grid-area: qc;
+  padding: 16px 12px;
+  border-left: 1px solid var(--color-border);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 14px;
+}
+
+.ad-item {
+  margin: 0;
+}
+
+.ad-item img {
+  max-width: 100%;
+  height: auto;
+  border-radius: 6px;
+  display: block;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.12);
+}
