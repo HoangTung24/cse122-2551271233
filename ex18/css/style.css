@@ -138,3 +138,21 @@ body {
 .culinary-list li {
   break-inside: avoid;
 }
+
+@media (max-width: 720px) {
+  .article-card {
+    padding: 20px 18px;
+  }
+
+  .article-title {
+    font-size: 25px;
+  }
+
+  .cot-bai {
+    grid-template-columns: 1fr;
+  }
+
+  .culinary-list {
+    columns: 1;
+  }
+}
