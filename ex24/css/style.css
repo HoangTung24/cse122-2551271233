@@ -158,3 +158,25 @@ body {
   background-color: var(--color-primary-hover);
   border-color: var(--color-primary-hover);
 }
+
+.plan-btn:focus-visible {
+  outline: 2px solid var(--color-primary);
+  outline-offset: 3px;
+}
+
+@media (max-width: 768px) {
+  .pricing-title {
+    font-size: 26px;
+  }
+
+  .pricing-grid {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+
+  .plan.hot,
+  .plan.hot:hover,
+  .plan:hover {
+    transform: none;
+  }
+}
