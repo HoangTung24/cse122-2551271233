@@ -77,6 +77,11 @@ body.toi .cong-gat {
   background-color: var(--nhan);
 }
 
+.cong-gat:focus-visible {
+  outline: 2px solid var(--nhan);
+  outline-offset: 3px;
+}
+
 .toggle-knob {
   position: absolute;
   top: 4px;
@@ -139,4 +144,14 @@ body.toi .toggle-knob {
   font-size: 14px;
   font-style: italic;
   opacity: 0.85;
+}
+
+@media (max-width: 520px) {
+  .page-title {
+    font-size: 21px;
+  }
+
+  .info-card {
+    padding: 16px 16px;
+  }
 }
