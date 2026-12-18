@@ -3,20 +3,28 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Bố cục cổng thông tin 4 vùng (banner, menu, main, qc) thay thế frameset bằng CSS Grid Areas và responsive mobile.">
   <title>Bài 21: Hệ thống bài tập Lập trình Web — CSS Grid Areas</title>
   <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
   <div class="portal-layout">
     <header class="portal-banner">
-      <img class="banner-logo" src="images/LogoTT.gif" alt="Logo">
+      <img
+        class="banner-logo"
+        src="images/LogoTT.gif"
+        alt="Logo"
+        width="96"
+        height="96"
+        decoding="async"
+      >
       <div class="banner-text">
         <h1 class="banner-title">Hệ thống bài tập Lập trình Web</h1>
         <p class="banner-subtitle">Cổng học liệu thực hành HTML5, CSS3 &amp; JavaScript</p>
       </div>
     </header>
 
-    <nav class="portal-menu">
+    <nav class="portal-menu" aria-label="Danh mục chủ đề học tập">
       <ul class="menu-list">
         <li><a class="menu-link is-active" href="#html-basics">Ngôn ngữ HTML</a></li>
         <li><a class="menu-link" href="#js-basics">Ngôn ngữ JavaScript</a></li>
@@ -26,13 +34,13 @@
     </nav>
 
     <main class="portal-main">
-      <section id="html-basics" class="topic-section">
+      <section id="html-basics" class="topic-section" aria-labelledby="html-heading">
         <h2 id="html-heading" class="section-title">Bài tập HTML cơ bản</h2>
 
-        <div class="topic-bar">
-          <span class="topic-pill">• Đảo chuỗi</span>
-          <span class="topic-pill">• Phân tích chuỗi</span>
-          <span class="topic-pill">• Tìm và thay thế</span>
+        <div class="topic-bar" role="list" aria-label="Các bài tập con">
+          <span class="topic-pill" role="listitem">• Đảo chuỗi</span>
+          <span class="topic-pill" role="listitem">• Phân tích chuỗi</span>
+          <span class="topic-pill" role="listitem">• Tìm và thay thế</span>
         </div>
 
         <article class="demo-box">
@@ -44,7 +52,7 @@
         </article>
       </section>
 
-      <section id="js-basics" class="info-strip">
+      <section id="js-basics" class="info-strip" aria-label="Tóm tắt các học phần tiếp theo">
         <p id="js-objects">
           <strong>Lộ trình tiếp theo:</strong> Thực hành lập trình JavaScript, thao tác DOM và đối tượng tích hợp.
         </p>
@@ -54,12 +62,24 @@
       </section>
     </main>
 
-    <aside class="portal-ads">
+    <aside class="portal-ads" aria-label="Khu vực quảng cáo">
       <figure class="ad-item">
-        <img src="images/Qcao01.gif" alt="Quảng cáo 1">
+        <img
+          src="images/Qcao01.gif"
+          alt="Quảng cáo 1"
+          width="130"
+          height="180"
+          decoding="async"
+        >
       </figure>
       <figure class="ad-item">
-        <img src="images/Qcao02.gif" alt="Quảng cáo 2">
+        <img
+          src="images/Qcao02.gif"
+          alt="Quảng cáo 2"
+          width="136"
+          height="210"
+          decoding="async"
+        >
       </figure>
     </aside>
   </div>
