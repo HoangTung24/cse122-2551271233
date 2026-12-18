@@ -11,6 +11,19 @@
   --shadow-portal: 0 12px 30px rgba(0, 0, 0, 0.14);
 }
 
+@media (prefers-color-scheme: dark) {
+  :root {
+    --color-page-bg: #0f172a;
+    --color-surface: #1e293b;
+    --color-bar-bg: #2d2614;
+    --color-bar-border: #785a1c;
+    --color-border: #334155;
+    --color-text: #e2e8f0;
+    --color-muted: #94a3b8;
+    --shadow-portal: 0 14px 36px rgba(0, 0, 0, 0.5);
+  }
+}
+
 * {
   box-sizing: border-box;
 }
