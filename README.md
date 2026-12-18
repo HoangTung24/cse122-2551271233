@@ -25,7 +25,14 @@ cse122-2551271233/
 ├── ex14/   # Bài 14: Trang chuyên đề "6 Kỳ quan thiên nhiên Việt Nam"
 ├── ex15/   # Bài 15: Ứng dụng Máy tính bỏ túi đơn giản (Calculator)
 ├── ex16/   # Bài 16: Ứng dụng Quản lý danh sách việc cần làm (To-do List)
-└── ex17/   # Bài 17: Kiểm tra dữ liệu biểu mẫu bằng JavaScript
+├── ex17/   # Bài 17: Kiểm tra dữ liệu biểu mẫu bằng JavaScript
+├── ex18/   # Bài 18: Bài viết "Bông điên điển" & Danh sách ẩm thực 2 cột
+├── ex19/   # Bài 19: Trang địa danh "Mũi Né – Huyền bí và quyến rũ"
+├── ex20/   # Bài 20: Phòng thí nghiệm hiệu ứng ảnh với CSS3 & SVG Filter
+├── ex21/   # Bài 21: Bố cục cổng thông tin 4 vùng với CSS Grid Areas
+├── ex22/   # Bài 22: Chuyển đổi giao diện Sáng / Tối với CSS Variables & JS
+├── ex23/   # Bài 23: Thư viện ảnh nghệ thuật với hiệu ứng Hover Zoom
+└── ex24/   # Bài 24: Bảng giá dịch vụ 3 gói chuyên nghiệp (Pricing Table)
 ```
 
 ## Danh sách bài tập
@@ -49,6 +56,13 @@ cse122-2551271233/
 | 15 | `ex15/` | Ứng dụng Máy tính bỏ túi đơn giản (Calculator) | [README.md](./ex15/README.md) |
 | 16 | `ex16/` | Ứng dụng Quản lý danh sách việc cần làm (To-do List) | [README.md](./ex16/README.md) |
 | 17 | `ex17/` | Kiểm tra dữ liệu biểu mẫu bằng JavaScript (Form Validation) | [README.md](./ex17/README.md) |
+| 18 | `ex18/` | Bài viết "Bông điên điển" & Danh sách ẩm thực 2 cột | [README.md](./ex18/README.md) |
+| 19 | `ex19/` | Trang địa danh "Mũi Né – Huyền bí và quyến rũ" | [README.md](./ex19/README.md) |
+| 20 | `ex20/` | Phòng thí nghiệm hiệu ứng ảnh với CSS3 & SVG Filter | [README.md](./ex20/README.md) |
+| 21 | `ex21/` | Bố cục cổng thông tin 4 vùng với CSS Grid Areas | [README.md](./ex21/README.md) |
+| 22 | `ex22/` | Chuyển đổi giao diện Sáng / Tối với CSS Variables & JS | [README.md](./ex22/README.md) |
+| 23 | `ex23/` | Thư viện ảnh nghệ thuật với hiệu ứng Hover Zoom | [README.md](./ex23/README.md) |
+| 24 | `ex24/` | Bảng giá dịch vụ 3 gói chuyên nghiệp (Pricing Table) | [README.md](./ex24/README.md) |
 
 ## Công nghệ & Quy chuẩn
 
