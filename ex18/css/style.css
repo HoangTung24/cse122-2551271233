@@ -10,6 +10,20 @@
   --shadow-card: 0 12px 30px rgba(230, 81, 0, 0.08);
 }
 
+@media (prefers-color-scheme: dark) {
+  :root {
+    --color-page-bg: #111827;
+    --color-surface: #1e293b;
+    --color-accent: #fb923c;
+    --color-green: #4ade80;
+    --color-aside-bg: #132a1c;
+    --color-text: #e2e8f0;
+    --color-muted: #94a3b8;
+    --color-border: #334155;
+    --shadow-card: 0 14px 32px rgba(0, 0, 0, 0.45);
+  }
+}
+
 * {
   box-sizing: border-box;
 }
@@ -155,4 +169,4 @@ body {
   .culinary-list {
     columns: 1;
   }
-}
+  }
