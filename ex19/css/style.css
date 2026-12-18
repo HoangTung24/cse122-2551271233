@@ -12,6 +12,22 @@
   --shadow-img: 0 10px 24px rgba(0, 0, 0, 0.2);
 }
 
+@media (prefers-color-scheme: dark) {
+  :root {
+    --color-page-bg: #0f172a;
+    --color-surface: #1e293b;
+    --color-gold: #eab308;
+    --color-gold-shadow: #422006;
+    --color-orange: #fb923c;
+    --color-keyword: #fb923c;
+    --color-box-bg: #172033;
+    --color-text: #e2e8f0;
+    --color-muted: #94a3b8;
+    --shadow-card: 0 16px 36px rgba(0, 0, 0, 0.5);
+    --shadow-img: 0 10px 24px rgba(0, 0, 0, 0.55);
+  }
+}
+
 * {
   box-sizing: border-box;
 }
