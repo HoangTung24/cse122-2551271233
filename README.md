@@ -1,6 +1,6 @@
 # CSE122 — Bài tập Thực hành Thiết kế Web (`2551271233`)
 
-Kho lưu trữ các bài thực hành môn **Thiết kế Web (CSE122)**, xây dựng bằng HTML5 ngữ nghĩa, CSS3 hiện đại và JavaScript thuần.
+Kho lưu trữ các bài thực hành môn **Thiết kế Web (CSE122)**, xây dựng bằng HTML5 ngữ nghĩa, CSS3 hiện đại, JavaScript ES6+ và Bootstrap 6.
 
 ## Cấu trúc thư mục
 
@@ -64,12 +64,6 @@ cse122-2551271233/
 | 23 | `ex23/` | Thư viện ảnh nghệ thuật với hiệu ứng Hover Zoom | [README.md](./ex23/README.md) |
 | 24 | `ex24/` | Bảng giá dịch vụ 3 gói chuyên nghiệp (Pricing Table) | [README.md](./ex24/README.md) |
 
-## Công nghệ & Quy chuẩn
-
-- **HTML5:** Cấu trúc ngữ nghĩa (`<main>`, `<header>`, `<article>`, `<section>`, `<figure>`), phân cấp tiêu đề chuẩn và thuộc tính hỗ trợ tiếp cận (`alt`, `aria-hidden`, `width`/`height` cho ảnh).
-- **CSS3:** Biến màu `:root`, Flexbox, CSS Grid, responsive với `@media` queries và đặt tên class theo chuẩn tiếng Anh `kebab-case`.
-- **Git Workflow:** Sử dụng chuẩn Conventional Commits (`feat`, `fix`, `style`, `docs`, `chore`) gắn phạm vi theo từng bài (`ex01`, `ex07`, ...).
-
 ## Hướng dẫn chạy local
 
 ```bash
@@ -78,7 +72,7 @@ cd cse122-2551271233
 npm start
 ```
 
-Hoặc mở trực tiếp file `exXX/index.html` bằng trình duyệt / VS Code Live Server.
+Hoặc mở trực tiếp file `exXX/index.html` bằng trình duyệt hoặc VS Code Live Server.
 
 ## Tác giả
 
