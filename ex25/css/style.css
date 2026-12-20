@@ -1,0 +1,17 @@
+/* Bài 25 — Trang du lịch với Navbar & Grid (Bootstrap 6) */
+
+:root {
+  --travel-card-img-height: 180px;
+  --travel-card-radius: 0.5rem;
+  --travel-hover-shadow: 0 0.75rem 1.5rem rgba(13, 110, 253, 0.15);
+}
+
+.card-img-top {
+  height: var(--travel-card-img-height);
+  object-fit: cover;
+}
+
+.card {
+  border-radius: var(--travel-card-radius);
+  overflow: hidden;
+}
