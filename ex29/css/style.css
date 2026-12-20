@@ -1,0 +1,10 @@
+/* Bài 29 — Bảng dữ liệu sinh viên & Phân trang (Bootstrap 6) */
+
+:root {
+  --grade-card-max-width: 960px;
+}
+
+.grade-card {
+  max-width: var(--grade-card-max-width);
+  margin: 0 auto;
+}
