@@ -1,0 +1,15 @@
+/* Bài 28 — Trình chiếu ảnh Carousel & Tabs (Bootstrap 6) */
+
+:root {
+  --carousel-max-width: 900px;
+  --carousel-photo-height: 360px;
+}
+
+.gallery-shell {
+  max-width: var(--carousel-max-width);
+}
+
+.carousel-photo {
+  height: var(--carousel-photo-height);
+  object-fit: cover;
+}
