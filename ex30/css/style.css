@@ -1,0 +1,14 @@
+/* Bài 30 — Bảng điều khiển quản trị Admin Dashboard (Bootstrap 6) */
+
+:root {
+  --sidebar-width: 230px;
+}
+
+.sidebar {
+  width: var(--sidebar-width);
+  flex: 0 0 var(--sidebar-width);
+}
+
+.progress {
+  --bs-progress-height: 6px;
+}
