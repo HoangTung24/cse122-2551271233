@@ -12,3 +12,29 @@
 .progress {
   --bs-progress-height: 6px;
 }
+
+.sidebar .nav-link:hover {
+  opacity: 1;
+}
+
+.sidebar .nav-link:focus-visible,
+.btn-solid:focus-visible {
+  outline: 2px solid #60a5fa;
+  outline-offset: 2px;
+}
+
+@media (max-width: 767.98px) {
+  .sidebar {
+    width: 100%;
+    flex: 0 0 100%;
+  }
+
+  .sidebar .nav {
+    flex-direction: row;
+    flex-wrap: wrap;
+  }
+
+  .sidebar .nav-link {
+    width: auto;
+  }
+}
