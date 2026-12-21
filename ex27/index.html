@@ -99,5 +99,17 @@
   </footer>
 
   <script type="module" src="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/js/bootstrap.bundle.min.js"></script>
+  <script type="module">
+    const dialogEl = document.getElementById("md");
+    const titleEl = document.getElementById("mdTitle");
+    const bodyEl = document.getElementById("mdBody");
+
+    dialogEl?.addEventListener("show.bs.dialog", (event) => {
+      const trigger = event.relatedTarget;
+      if (!trigger) return;
+      titleEl.textContent = trigger.dataset.title ?? "Thông tin chi tiết";
+      bodyEl.textContent = trigger.dataset.info ?? "";
+    });
+  </script>
 </body>
 </html>
