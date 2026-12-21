@@ -12,4 +12,23 @@
 
 .card {
   overflow: hidden;
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.card:hover {
+  transform: translateY(-4px);
+  box-shadow: var(--spot-hover-shadow);
+}
+
+.btn-solid:focus-visible,
+.accordion-header:focus-visible,
+.btn-close:focus-visible {
+  outline: 2px solid #dc3545;
+  outline-offset: 2px;
+}
+
+@media (max-width: 575.98px) {
+  :root {
+    --spot-img-height: 160px;
+  }
 }
