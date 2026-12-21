@@ -14,4 +14,23 @@
 .card {
   border-radius: var(--travel-card-radius);
   overflow: hidden;
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.card:hover {
+  transform: translateY(-4px);
+  box-shadow: var(--travel-hover-shadow);
+}
+
+.nav-link:focus-visible,
+.btn-outline:focus-visible,
+.navbar-brand:focus-visible {
+  outline: 2px solid currentColor;
+  outline-offset: 3px;
+}
+
+@media (max-width: 575.98px) {
+  :root {
+    --travel-card-img-height: 160px;
+  }
 }
