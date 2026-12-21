@@ -7,3 +7,17 @@
 .club-card {
   max-width: var(--club-card-max-width);
 }
+
+.form-control:focus-visible,
+.radio:focus-visible,
+.check:focus-visible,
+.btn-solid:focus-visible {
+  outline: 2px solid #198754;
+  outline-offset: 2px;
+}
+
+@media (max-width: 575.98px) {
+  .club-card .card-body {
+    padding: 1.25rem;
+  }
+}
