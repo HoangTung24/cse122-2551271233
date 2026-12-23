@@ -3,6 +3,8 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Trang sản phẩm du lịch Danh lam thắng cảnh bằng Bootstrap 6 kết hợp Card, native Dialog (Modal) cập nhật nội dung động và Accordion thuần HTML.">
+  <meta name="theme-color" content="#dc3545">
   <title>Bài 27: Danh lam thắng cảnh — Card, Modal &amp; Accordion</title>
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/css/bootstrap.min.css">
   <link rel="stylesheet" href="css/style.css">
@@ -10,17 +12,24 @@
 <body class="bg-1 py-7">
   <main class="container">
     <header class="mb-7">
-      <h1 class="h2 text-center fg-danger fw-bold">Danh lam thắng cảnh</h1>
+      <h1 id="page-heading" class="h2 text-center fg-danger fw-bold">Danh lam thắng cảnh</h1>
     </header>
 
-    <section class="row g-7">
+    <section class="row g-7" aria-labelledby="page-heading">
       <div class="sm:col-6 lg:col-4">
         <article class="card h-100 shadow-sm">
-          <img src="images/2-son-doong.jpg" class="card-img-top" alt="Hang Sơn Đoòng">
+          <img src="images/2-son-doong.jpg" class="card-img-top" alt="Hang Sơn Đoòng" width="768" height="1024" decoding="async">
           <div class="card-body">
             <h5 class="card-title">Hang Sơn Đoòng</h5>
             <p class="card-text fg-3">Hang động tự nhiên lớn nhất thế giới tại Quảng Bình.</p>
-            <button type="button" class="btn-solid theme-danger mt-auto w-100" data-bs-toggle="dialog" data-bs-target="#md" data-title="Hang Sơn Đoòng" data-info="Địa điểm: Vườn quốc gia Phong Nha - Kẻ Bàng, Quảng Bình. Lịch trình thám hiểm: 4 ngày 3 đêm. Thời điểm lý tưởng: Tháng 1 – Tháng 8 hằng năm.">
+            <button
+              type="button"
+              class="btn-solid theme-danger mt-auto w-100"
+              data-bs-toggle="dialog"
+              data-bs-target="#md"
+              data-title="Hang Sơn Đoòng"
+              data-info="Địa điểm: Vườn quốc gia Phong Nha - Kẻ Bàng, Quảng Bình. Lịch trình thám hiểm: 4 ngày 3 đêm. Thời điểm lý tưởng: Tháng 1 – Tháng 8 hằng năm."
+            >
               Chi tiết
             </button>
           </div>
@@ -29,11 +38,18 @@
 
       <div class="sm:col-6 lg:col-4">
         <article class="card h-100 shadow-sm">
-          <img src="images/5-mekong.jpg" class="card-img-top" alt="Đồng bằng sông Cửu Long">
+          <img src="images/5-mekong.jpg" class="card-img-top" alt="Đồng bằng sông Cửu Long" width="1280" height="853" loading="lazy" decoding="async">
           <div class="card-body">
             <h5 class="card-title">Đồng bằng sông Cửu Long</h5>
             <p class="card-text fg-3">Chợ nổi, miệt vườn trái cây và văn hóa sông nước miền Tây.</p>
-            <button type="button" class="btn-solid theme-danger mt-auto w-100" data-bs-toggle="dialog" data-bs-target="#md" data-title="Đồng bằng sông Cửu Long" data-info="Địa điểm: Cần Thơ – Bến Tre – An Giang. Lịch trình tham quan: 3 ngày 2 đêm. Trải nghiệm chợ nổi Cái Răng, miệt vườn và ẩm thực sông nước.">
+            <button
+              type="button"
+              class="btn-solid theme-danger mt-auto w-100"
+              data-bs-toggle="dialog"
+              data-bs-target="#md"
+              data-title="Đồng bằng sông Cửu Long"
+              data-info="Địa điểm: Cần Thơ – Bến Tre – An Giang. Lịch trình tham quan: 3 ngày 2 đêm. Trải nghiệm chợ nổi Cái Răng, miệt vườn và ẩm thực sông nước."
+            >
               Chi tiết
             </button>
           </div>
@@ -42,11 +58,18 @@
 
       <div class="sm:col-6 lg:col-4">
         <article class="card h-100 shadow-sm">
-          <img src="images/6-phong-nha.jpg" class="card-img-top" alt="Động Phong Nha">
+          <img src="images/6-phong-nha.jpg" class="card-img-top" alt="Động Phong Nha" width="1280" height="763" loading="lazy" decoding="async">
           <div class="card-body">
             <h5 class="card-title">Động Phong Nha</h5>
             <p class="card-text fg-3">Hệ thống thạch nhũ kỳ ảo bên dòng sông Son xanh biếc.</p>
-            <button type="button" class="btn-solid theme-danger mt-auto w-100" data-bs-toggle="dialog" data-bs-target="#md" data-title="Động Phong Nha" data-info="Địa điểm: Bố Trạch, Quảng Bình. Giá vé tham quan: 150.000đ/người (chưa gồm thuyền sông Son). Giờ mở cửa: 07:30 – 16:00 hằng ngày.">
+            <button
+              type="button"
+              class="btn-solid theme-danger mt-auto w-100"
+              data-bs-toggle="dialog"
+              data-bs-target="#md"
+              data-title="Động Phong Nha"
+              data-info="Địa điểm: Bố Trạch, Quảng Bình. Giá vé tham quan: 150.000đ/người (chưa gồm thuyền sông Son). Giờ mở cửa: 07:30 – 16:00 hằng ngày."
+            >
               Chi tiết
             </button>
           </div>
@@ -54,7 +77,7 @@
       </div>
     </section>
 
-    <section class="mt-7">
+    <section class="mt-7" aria-label="Thông tin hữu ích khi du lịch">
       <div class="accordion theme-primary shadow-sm" id="ac">
         <details class="accordion-item" name="ac" open>
           <summary class="accordion-header">
@@ -83,10 +106,10 @@
     </section>
   </main>
 
-  <dialog class="dialog" id="md">
+  <dialog class="dialog" id="md" aria-labelledby="mdTitle">
     <div class="dialog-header">
       <h5 class="dialog-title" id="mdTitle">Thông tin chi tiết</h5>
-      <button type="button" class="btn-close" data-bs-dismiss="dialog"></button>
+      <button type="button" class="btn-close" data-bs-dismiss="dialog" aria-label="Đóng hộp thoại"></button>
     </div>
     <div class="dialog-body" id="mdBody"></div>
     <div class="dialog-footer">
