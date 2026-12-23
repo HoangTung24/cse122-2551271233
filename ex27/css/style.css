@@ -27,6 +27,16 @@
   outline-offset: 2px;
 }
 
+@media (prefers-reduced-motion: reduce) {
+  .card {
+    transition: none;
+  }
+
+  .card:hover {
+    transform: none;
+  }
+}
+
 @media (max-width: 575.98px) {
   :root {
     --spot-img-height: 160px;
