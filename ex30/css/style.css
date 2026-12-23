@@ -1,6 +1,7 @@
 /* Bài 30 — Bảng điều khiển quản trị Admin Dashboard (Bootstrap 6) */
 
 :root {
+  color-scheme: light dark;
   --sidebar-width: 230px;
 }
 
@@ -21,6 +22,21 @@
 .btn-solid:focus-visible {
   outline: 2px solid #60a5fa;
   outline-offset: 2px;
+}
+
+@media (prefers-color-scheme: dark) {
+  body.bg-1 {
+    background-color: #0f172a;
+    color: #e2e8f0;
+  }
+
+  .card,
+  .card-header.bg-white,
+  .list-group-item {
+    background-color: #1e293b;
+    color: #e2e8f0;
+    border-color: #334155;
+  }
 }
 
 @media (prefers-reduced-motion: reduce) {
