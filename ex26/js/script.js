@@ -9,19 +9,48 @@
 
   if (!form || !resultEl) return;
 
+  const getSelectedSkill = () => {
+    const checked = form.querySelector('input[name="kn"]:checked');
+    return checked ? checked.value : "HTML5 / CSS3";
+  };
+
+  const showResult = (message, isSuccess) => {
+    resultEl.textContent = message;
+    resultEl.classList.toggle("theme-success", isSuccess);
+    resultEl.classList.toggle("theme-danger", !isSuccess);
+    resultEl.classList.remove("d-none");
+  };
+
+  const hideResult = () => {
+    resultEl.textContent = "";
+    resultEl.classList.add("d-none");
+  };
+
   form.addEventListener("submit", (event) => {
     event.preventDefault();
-    if (!form.checkValidity()) return;
 
-    const checked = form.querySelector('input[name="kn"]:checked');
-    const skill = checked ? checked.value : "HTML5 / CSS3";
+    if (!form.checkValidity()) {
+      form.reportValidity();
+      const firstInvalid = form.querySelector(":invalid");
+      if (firstInvalid) {
+        firstInvalid.focus();
+      }
+      showResult("Vui lòng kiểm tra và điền đầy đủ các thông tin bắt buộc.", false);
+      return;
+    }
 
-    resultEl.textContent = `Đăng ký thành công: ${fullNameInput.value.trim()} (${studentIdInput.value.trim()} - ${classSelect.value}) | Kỹ năng: ${skill}`;
-    resultEl.classList.remove("d-none");
+    const fullName = fullNameInput.value.trim();
+    const studentId = studentIdInput.value.trim();
+    const className = classSelect.value;
+    const skill = getSelectedSkill();
+
+    showResult(
+      `Đăng ký thành công: ${fullName} (${studentId} - ${className}) | Kỹ năng: ${skill}`,
+      true
+    );
   });
 
   form.addEventListener("reset", () => {
-    resultEl.textContent = "";
-    resultEl.classList.add("d-none");
+    hideResult();
   });
 })();
