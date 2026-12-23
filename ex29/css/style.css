@@ -14,6 +14,12 @@
   outline-offset: 2px;
 }
 
+@media (prefers-reduced-motion: reduce) {
+  * {
+    transition: none !important;
+  }
+}
+
 @media (max-width: 575.98px) {
   .grade-card .card-body {
     padding: 1.25rem;
