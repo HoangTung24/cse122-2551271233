@@ -32,7 +32,13 @@ cse122-2551271233/
 ├── ex21/   # Bài 21: Bố cục cổng thông tin 4 vùng với CSS Grid Areas
 ├── ex22/   # Bài 22: Chuyển đổi giao diện Sáng / Tối với CSS Variables & JS
 ├── ex23/   # Bài 23: Thư viện ảnh nghệ thuật với hiệu ứng Hover Zoom
-└── ex24/   # Bài 24: Bảng giá dịch vụ 3 gói chuyên nghiệp (Pricing Table)
+├── ex24/   # Bài 24: Bảng giá dịch vụ 3 gói chuyên nghiệp (Pricing Table)
+├── ex25/   # Bài 25: Trang du lịch với Navbar & Grid (Bootstrap 6)
+├── ex26/   # Bài 26: Form đăng ký CLB Lập trình Web với Bootstrap 6
+├── ex27/   # Bài 27: Trang sản phẩm du lịch với Card, Modal & Accordion
+├── ex28/   # Bài 28: Trình chiếu ảnh Carousel & Tabs
+├── ex29/   # Bài 29: Bảng dữ liệu sinh viên & Phân trang
+└── ex30/   # Bài 30: Bảng điều khiển quản trị Admin Dashboard
 ```
 
 ## Danh sách bài tập
@@ -63,6 +69,19 @@ cse122-2551271233/
 | 22 | `ex22/` | Chuyển đổi giao diện Sáng / Tối với CSS Variables & JS | [README.md](./ex22/README.md) |
 | 23 | `ex23/` | Thư viện ảnh nghệ thuật với hiệu ứng Hover Zoom | [README.md](./ex23/README.md) |
 | 24 | `ex24/` | Bảng giá dịch vụ 3 gói chuyên nghiệp (Pricing Table) | [README.md](./ex24/README.md) |
+| 25 | `ex25/` | Trang du lịch với Navbar & Grid (Bootstrap 6) | [README.md](./ex25/README.md) |
+| 26 | `ex26/` | Form đăng ký CLB Lập trình Web với Bootstrap 6 | [README.md](./ex26/README.md) |
+| 27 | `ex27/` | Trang sản phẩm du lịch với Card, Modal & Accordion | [README.md](./ex27/README.md) |
+| 28 | `ex28/` | Trình chiếu ảnh Carousel & Tabs | [README.md](./ex28/README.md) |
+| 29 | `ex29/` | Bảng dữ liệu sinh viên & Phân trang | [README.md](./ex29/README.md) |
+| 30 | `ex30/` | Bảng điều khiển quản trị Admin Dashboard | [README.md](./ex30/README.md) |
+
+## Công nghệ & Quy chuẩn
+
+- **HTML5:** Cấu trúc ngữ nghĩa (`<main>`, `<header>`, `<nav>`, `<article>`, `<section>`, `<aside>`, `<footer>`, `<dialog>`, `<details>`), phân cấp tiêu đề chuẩn và thuộc tính hỗ trợ tiếp cận (`alt`, `aria-*`, `width`/`height`, `decoding="async"`, `loading="lazy"`).
+- **CSS3 & Bootstrap 6:** Biến màu `:root`, `color-scheme: light dark`, Flexbox, CSS Grid, Bootstrap `6.0.0-alpha.2`, `@media (prefers-color-scheme: dark)` và `@media (prefers-reduced-motion: reduce)`.
+- **JavaScript ES6+:** Mã tách module / `defer`, arrow functions, DOM API an toàn, không dùng `eval()`.
+- **Git Workflow:** Sử dụng chuẩn Conventional Commits (`feat`, `fix`, `style`, `docs`, `refactor`, `assets`, `chore`) gắn phạm vi theo từng bài (`ex01`–`ex30`).
 
 ## Hướng dẫn chạy local
 
