@@ -1,6 +1,7 @@
 /* Bài 28 — Trình chiếu ảnh Carousel & Tabs (Bootstrap 6) */
 
 :root {
+  color-scheme: light dark;
   --carousel-max-width: 900px;
   --carousel-photo-height: 360px;
 }
@@ -19,6 +20,19 @@
 .carousel-indicators button:focus-visible {
   outline: 2px solid #0d6efd;
   outline-offset: 2px;
+}
+
+@media (prefers-color-scheme: dark) {
+  body.bg-1 {
+    background-color: #0f172a;
+    color: #e2e8f0;
+  }
+
+  .tab-content {
+    background-color: #1e293b;
+    color: #e2e8f0;
+    border-color: #334155;
+  }
 }
 
 @media (prefers-reduced-motion: reduce) {
