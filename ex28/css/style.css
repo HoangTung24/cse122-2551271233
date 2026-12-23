@@ -21,6 +21,12 @@
   outline-offset: 2px;
 }
 
+@media (prefers-reduced-motion: reduce) {
+  .carousel {
+    scroll-behavior: auto;
+  }
+}
+
 @media (max-width: 575.98px) {
   :root {
     --carousel-photo-height: 240px;
