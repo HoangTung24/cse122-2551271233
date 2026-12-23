@@ -1,6 +1,7 @@
 /* Bài 25 — Trang du lịch với Navbar & Grid (Bootstrap 6) */
 
 :root {
+  color-scheme: light dark;
   --travel-card-img-height: 180px;
   --travel-card-radius: 0.5rem;
   --travel-hover-shadow: 0 0.75rem 1.5rem rgba(13, 110, 253, 0.15);
@@ -27,6 +28,20 @@
 .navbar-brand:focus-visible {
   outline: 2px solid currentColor;
   outline-offset: 3px;
+}
+
+@media (prefers-color-scheme: dark) {
+  body.bg-1 {
+    background-color: #0f172a;
+    color: #e2e8f0;
+  }
+
+  .hero-banner,
+  .card {
+    background-color: #1e293b;
+    color: #e2e8f0;
+    border-color: #334155;
+  }
 }
 
 @media (prefers-reduced-motion: reduce) {
